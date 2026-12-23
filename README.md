@@ -14,7 +14,7 @@
 - 🤖 Experienced in **LLM training & evaluation**, **Machine Learning**, and **Computer Vision**
 - 🌱 Building end-to-end systems with **Python, PyTorch/TensorFlow, YOLO, FastAPI, Streamlit, and Google ADK**
 - 🏆 Active hackathon builder (**Smart India Hackathon 2026** — Team *anantaNetra*)
-- 📫 Reach me at **[your-email@gmail.com](mailto:your-email@gmail.com)** *(update with your email)*
+- 📫 Reach me at **[mayurkusmade7@gmail.com](mailto:mayurkusmade7@gmail.com)** *(update with your email)*
 - 🌍 Based in **Maharashtra, India** · Open to AI Engineering, ML, Data Science & GenAI opportunities
 
 ---
