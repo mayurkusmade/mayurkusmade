@@ -72,7 +72,6 @@
 | **FailureGaurdAI** | Predictive AI system for failure detection and monitoring | Python, ML | [GitHub Repo](https://github.com/mayurkusmade/FailureGaurdAI) |
 | **FlyRank ML Internship** | Structured ML data framing, dataset validation, and research notebooks | Python, Pandas, Scikit-learn | [GitHub Repo](https://github.com/mayurkusmade/flyrank-ml-internship-starter) |
 | **PredictX** | Supervised ML multi-disease prediction web application | Logistic Regression, SVC, RF, XGBoost, Streamlit | [GitHub Profile](https://github.com/mayurkusmade) |
-| **Mausam** *(SIH 2026)* | Smart weather & live AQI advisory app using India's OGD API | FastAPI, Gemini API, Python | [GitHub Profile](https://github.com/mayurkusmade) |
 | **Recipe Explorer** | Interactive recipe discovery application | Web / JS | [GitHub Repo](https://github.com/mayurkusmade/recipe-explorer-mayurkusmade) |
 
 ---
